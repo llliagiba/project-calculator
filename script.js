@@ -1,6 +1,7 @@
 let num1;
 let num2;
 let operator;
+const buttonsContainer = document.querySelector(".buttons-container")
 
 function add(num1, num2) {
     return num1 + num2;
@@ -36,5 +37,8 @@ function operate(num1, num2, operator) {
     }
 }
 
+function populateDisplay() {
+    buttonsContainer.addEventListener("click")
+}
 
 
